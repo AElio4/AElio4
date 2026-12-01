@@ -15,10 +15,10 @@ Documenting my transition from technical field service to IT and security throug
   - [Network-wide DNS Filtering & Troubleshooting](https://github.com/AElio4/pihole-dns-home-lab)
 - <b>OPNsense Firewall Lab</b>
   - [Firewall Deployment, DHCP, DNS & Network Troubleshooting](https://github.com/AElio4/OPNsense-Firewall-Lab)
-- <b>Active Directory (up next)</b>
+- <b>Active Directory Lab</b>
+  - [Bulk User Creation with PowerShell, Duplicate Handling & Event ID 4720 Analysis](https://github.com/AElio4/AD-Bulk-User-Creation)
   - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
   - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
   - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
 - <b>Splunk / Wazuh Home SOC</b>
   - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
