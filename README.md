@@ -17,13 +17,8 @@ Documenting my transition from technical field service to IT and security throug
   - [Firewall Deployment, DHCP, DNS & Network Troubleshooting](https://github.com/AElio4/OPNsense-Firewall-Lab)
 - <b>Active Directory Lab</b>
   - [Bulk User Creation with PowerShell, Duplicate Handling & Event ID 4720 Analysis](https://github.com/AElio4/AD-Bulk-User-Creation)
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>Splunk / Wazuh Home SOC</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
+- <b>Wazuh Home SOC</b>
+  - Raspberry Pi honeypot (OpenCanary) with custom MITRE-mapped Wazuh detections (write-up coming soon)
 
 
 <h2> 📜 Certifications:</h2>
@@ -32,18 +27,3 @@ Documenting my transition from technical field service to IT and security throug
   <li>ISC2 Certified in Cybersecurity (CC)</li>
   <li>Cisco Networking Academy: Networking Basic</li>
 </ul>
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
