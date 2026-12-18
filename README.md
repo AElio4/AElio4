@@ -18,7 +18,7 @@ Documenting my transition from technical field service to IT and security throug
 - <b>Active Directory Lab</b>
   - [Bulk User Creation with PowerShell, Duplicate Handling & Event ID 4720 Analysis](https://github.com/AElio4/AD-Bulk-User-Creation)
 - <b>Wazuh Home SOC</b>
-  - Raspberry Pi honeypot (OpenCanary) with custom MITRE-mapped Wazuh detections (write-up coming soon)
+  - [Raspberry Pi Honeypot (OpenCanary) with Custom MITRE-Mapped Wazuh Detections](https://github.com/AElio4/Pi-Honeypot-Wazuh-Lab)
 
 
 <h2> 📜 Certifications:</h2>
