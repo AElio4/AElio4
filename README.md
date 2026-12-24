@@ -16,9 +16,9 @@ Documenting my transition from technical field service to IT and security throug
 - <b>OPNsense Firewall Lab</b>
   - [Firewall Deployment, DHCP, DNS & Network Troubleshooting](https://github.com/AElio4/OPNsense-Firewall-Lab)
 - <b>Active Directory Lab</b>
-  - [Bulk User Creation with PowerShell, Duplicate Handling & Event ID 4720 Analysis](https://github.com/AElio4/AD-Bulk-User-Creation)
+  - [Onboarding 200 Users with PowerShell, and Finding the Four It Missed](https://github.com/AElio4/AD-Bulk-User-Creation)
 - <b>Wazuh Home SOC</b>
-  - [Raspberry Pi Honeypot (OpenCanary) with Custom MITRE-Mapped Wazuh Detections](https://github.com/AElio4/Pi-Honeypot-Wazuh-Lab)
+  - [A Decoy NAS on a Raspberry Pi That Alerts My Wazuh SIEM When Someone Tries to Log In](https://github.com/AElio4/Pi-Honeypot-Wazuh-Lab)
 
 
 <h2> 📜 Certifications:</h2>
