@@ -29,6 +29,10 @@ Documenting my transition from technical field service to IT and security throug
 - <b>OPNsense Firewall Lab</b>
   - [Putting OPNsense in Control of a Network](https://github.com/AElio4/OPNsense-Firewall-Lab)
   - [In Action: Blocking One Destination, and Proving It with the Log](https://github.com/AElio4/OPNsense-Firewall-Lab#putting-the-firewall-to-work)
+- <b>macOS Outage Investigation</b>
+  - [Tracing a Two-Day Outage to Its Cause, Then Making the Machine Recover by Itself](https://github.com/AElio4/macOS-Outage-Investigation)
+  - [Key Decision: Giving One Small App Access Instead of Every Script](https://github.com/AElio4/macOS-Outage-Investigation#the-key-decision)
+  - [In Action: Testing Each Recovery by Causing the Failure](https://github.com/AElio4/macOS-Outage-Investigation#how-it-recovers)
 
 <h2> 📜 Certifications:</h2>
 <ul>
